@@ -1,0 +1,51 @@
+[workspace]
+members = [
+    "crates/core",
+    "crates/peer",
+    "crates/server",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/vitorecomp/home-drive"
+
+[workspace.dependencies]
+tokio = { version = "1", features = ["full"] }
+quinn = { version = "0.11", default-features = false, features = ["runtime-tokio", "rustls-ring"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std"] }
+rcgen = "0.13"
+ed25519-dalek = { version = "2", features = ["rand_core", "pkcs8"] }
+blake3 = "1"
+fastcdc = "3"
+zstd = "0.13"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+postcard = { version = "1", features = ["alloc"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+thiserror = "2"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+mdns-sd = "0.11"
+notify = "7"
+ignore = "0.4"
+similar = "2"
+hex = "0.4"
+chrono = { version = "0.4", features = ["serde"] }
+unicode-normalization = "0.1"
+if-addrs = "0.13"
+rand = "0.8"
+axum = { version = "0.8", features = ["ws"] }
+tower = "0.5"
+tower-http = { version = "0.6", features = ["cors", "trace"] }
+rust-embed = "8"
+mime_guess = "2"
+clap = { version = "4", features = ["derive", "env"] }
+open = "5"
+directories = "5"
+tempfile = "3"
+futures = "0.3"
+reqwest = { version = "0.12", default-features = false, features = ["json"] }

@@ -1,0 +1,43 @@
+[package]
+name = "homedrive-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+tokio.workspace = true
+quinn.workspace = true
+rustls.workspace = true
+rcgen.workspace = true
+ed25519-dalek.workspace = true
+blake3.workspace = true
+fastcdc.workspace = true
+zstd.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+postcard.workspace = true
+uuid.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+mdns-sd.workspace = true
+notify.workspace = true
+ignore.workspace = true
+similar.workspace = true
+hex.workspace = true
+chrono.workspace = true
+unicode-normalization.workspace = true
+if-addrs.workspace = true
+rand.workspace = true
+
+[target.'cfg(target_os = "windows")'.dependencies]
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_Networking_WinSock",
+    "Win32_NetworkManagement_IpHelper",
+    "Win32_NetworkManagement_WiFi",
+] }
+
+[dev-dependencies]
+tempfile.workspace = true
+tracing-subscriber.workspace = true

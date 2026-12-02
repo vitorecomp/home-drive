@@ -1,15 +1,26 @@
-# Binaries for programs and plugins
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
 
-# Test binary, built with `go test -c`
-*.test
+# Node / Web UI
+web/node_modules/
+web/package-lock.json
+web/dist/
+web/.vite/
 
-# Output of the go coverage tool, specifically when used with LiteIDE
-*.out
+# Local runtime & SQLite databases
+*.db
+*.db-wal
+*.db-shm
+/data/
+.env
+.env.local
 
-# Dependency directories (remove the comment below to include it)
-# vendor/
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
