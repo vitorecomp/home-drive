@@ -1,6 +1,7 @@
 pub mod chunker;
 pub mod ignore;
 pub mod model;
+pub mod net;
 pub mod store;
 pub mod sync;
 
