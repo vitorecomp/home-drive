@@ -1,6 +1,7 @@
 pub mod chunker;
 pub mod ignore;
 pub mod model;
+pub mod store;
 
 use thiserror::Error;
 
