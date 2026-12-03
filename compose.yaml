@@ -1,0 +1,22 @@
+services:
+  homedrive-server:
+    build: .
+    image: homedrive-server:latest
+    container_name: homedrive-server
+    restart: unless-stopped
+    # Host networking enables zero-config LAN mDNS peer discovery.
+    # For bridge networking, remove network_mode, publish 8385/tcp & 22000/udp,
+    # and configure static seed addresses on peers.
+    network_mode: host
+    volumes:
+      - ./data:/data
+    environment:
+      HOMEDRIVE_DATA_DIR: /data
+      HOMEDRIVE_NODE_NAME: home-server
+      HOMEDRIVE_CLUSTER: home-drive
+      HOMEDRIVE_UI_PORT: "8385"
+      HOMEDRIVE_QUIC_PORT: "22000"
+      # Optional: cap server blob storage in GiB (omit or 0 for unlimited)
+      # HOMEDRIVE_MAX_STORAGE_GB: "500"
+      # Optional: require a password to access the LAN Web UI
+      # HOMEDRIVE_UI_PASSWORD: "change-me"

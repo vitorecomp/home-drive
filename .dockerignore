@@ -1,0 +1,9 @@
+.git/
+target/
+web/node_modules/
+web/package-lock.json
+web/dist/
+data/
+*.db
+*.db-wal
+*.db-shm
