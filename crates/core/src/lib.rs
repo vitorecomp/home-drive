@@ -1,7 +1,9 @@
 pub mod chunker;
+pub mod engine;
 pub mod ignore;
 pub mod model;
 pub mod net;
+pub mod replication;
 pub mod store;
 pub mod sync;
 
